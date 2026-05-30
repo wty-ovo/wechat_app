@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd /d D:\\\\code\\\\wechat_app)",
+      "Bash(dir /b)",
+      "Bash(dir D:\\\\code\\\\wechat_app *)",
+      "Bash(dir /s /b \"D:\\\\code\\\\wechat_app\\\\miniprogram\")",
+      "Bash(dir *)",
+      "Bash(sed -n '9,15p' miniprogram/pages/index/index.wxml)",
+      "Bash(sed -n '138,153p' miniprogram/pages/index/index.js)",
+      "Bash(sed -n '262,305p' miniprogram/pages/index/index.js)",
+      "Bash(sed -n '88,115p' miniprogram/pages/index/index.js)",
+      "Bash(sed -n '3,8p' miniprogram/pages/index/index.wxml)",
+      "Bash(sed -n '87,180p' miniprogram/pages/index/index.js)",
+      "Bash(sed -n '20,25p' miniprogram/pages/index/index.wxml)",
+      "Bash(python *)",
+      "Bash(python3 *)",
+      "Bash(echo 'f.write\\(\"Page\\({\\\\\\\\n\"\\)')",
+      "Bash(echo 'f.write\\(\"  data: {\\\\\\\\n\"\\)')",
+      "Bash(echo 'f.write\\(\"    rooms: [], headers: [], tableData: [], totalBeds: 0,\\\\\\\\n\"\\)')",
+      "Bash(echo 'f.write\\(\"    showAddRoomModal: false, showGuestModal: false,\\\\\\\\n\"\\)')",
+      "Bash(node *)"
+    ]
+  }
+}

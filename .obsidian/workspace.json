@@ -1,0 +1,202 @@
+{
+  "main": {
+    "id": "19c96ec23f63bdad",
+    "type": "split",
+    "children": [
+      {
+        "id": "e65d56ef832c00cd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "83df8168695d8aee",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "prd/住客入住登记表.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "住客入住登记表"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "bf2f437064a91fde",
+    "type": "split",
+    "children": [
+      {
+        "id": "520e15053f4c3d9c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b57633d5f69bed1a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "7d6650ac0c8018a2",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "00368eb85952c0a6",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "dc9d85ceb9c43d59",
+    "type": "split",
+    "children": [
+      {
+        "id": "d6732c59a17e49cc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5f78772644959566",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "prd/酒店登记表.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "酒店登记表 的反向链接列表"
+            }
+          },
+          {
+            "id": "379e5bc0e8006096",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "prd/酒店登记表.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "酒店登记表 的出链列表"
+            }
+          },
+          {
+            "id": "e25c092f0a44e420",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "499b3ac733005c0d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "1b57939a7f8f0cfd",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "prd/酒店登记表.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "酒店登记表 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "83df8168695d8aee",
+  "lastOpenFiles": [
+    "miniprogram/pages/index/index.wxml.tmp.7600.b47d31f609f5",
+    "miniprogram/pages/index/index.js.tmp.7600.229ea40f5ad8",
+    "miniprogram/pages/index/index.js.tmp.7600.d42baabc9e61",
+    "miniprogram/pages/index/index.js.tmp.7600.31dc0233e9d0",
+    "miniprogram/pages/index/index.js.tmp.7600.bd0b9f2c59af",
+    "miniprogram/pages/index/index.js.tmp.7600.def9975aa617",
+    "miniprogram/pages/index/index.wxml.tmp.7600.37a8458a1c8d",
+    "miniprogram/pages/index/index.js.tmp.7600.dee8c2d5fc4d",
+    "miniprogram/pages/index/index.wxml.tmp.7600.0fb0e4dafbb8",
+    "miniprogram/pages/index/index.js.tmp.7600.2ae169db3a7e",
+    "miniprogram/pages/index/index.js.tmp.7600.6b5dd8792e5e",
+    "prd/住客表.png",
+    "prd/住客管理表.png"
+  ]
+}

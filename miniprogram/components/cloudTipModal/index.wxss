@@ -1,0 +1,30 @@
+.container {
+  padding: 20rpx;
+}
+.table-title {
+  font-size: 36rpx;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 20rpx;
+}
+.table {
+  border: 1rpx solid #ccc; /* 外边框 */
+  font-size: 28rpx;
+}
+.tr {
+  display: flex;
+  border-bottom: 1rpx solid #ccc; /* 行与行之间的横线 */
+}
+.th {
+  background-color: #f5f5f5; /* 表头加个浅灰色背景 */
+  font-weight: bold;
+}
+.td {
+  flex: 1; /* 让四列平均分配宽度 */
+  padding: 20rpx 10rpx;
+  text-align: center; /* 文字居中 */
+  border-right: 1rpx solid #ccc; /* 列与列之间的竖线 */
+}
+.td:last-child {
+  border-right: none; /* 去掉最后一列右边的线 */
+}

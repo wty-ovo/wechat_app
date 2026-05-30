@@ -1,0 +1,104 @@
+<!-- 公寓住客入住表 — 水平时间轴表格 -->
+<view class="container">
+  <!-- 顶部操作栏 -->
+  <view class="toolbar">
+    <button class="btn-add" bindtap="showAddRoom">＋ 添加房间</button>
+  </view>
+
+  <!-- 图例 -->
+  <view class="legend">
+    <view class="legend-item"><view class="dot dot-blue"></view>入住中</view>
+    <view class="legend-item"><view class="dot dot-red"></view>长住(&gt;7天)</view>
+    <view class="legend-item"><view class="dot dot-orange"></view>预住(未入住)</view>
+  </view>
+
+  <!-- 空状态 -->
+  <view wx:if="{{totalBeds === 0}}" class="empty-tip">
+    暂无房间数据，点击上方「添加房间」添加床位
+  </view>
+
+  <!-- 表格 -->
+  <scroll-view wx:if="{{totalBeds > 0}}" class="table-scroll" scroll-x enhanced show-scrollbar="{{false}}">
+    <view class="table">
+      <!-- 表头 -->
+      <view class="tr header">
+        <view class="th th-room">房间/床位</view>
+        <view wx:for="{{headers}}" wx:key="*this" class="th th-date {{item.isToday ? 'th-today' : ''}} {{item.isYesterday ? 'th-yesterday' : ''}}">
+          <view class="date-label">{{item.label}}</view>
+          <view class="date-remaining">余{{item.remaining}}</view>
+        </view>
+      </view>
+
+      <!-- 数据行 -->
+      <view wx:for="{{tableData}}" wx:key="rowId" wx:for-item="row" class="tr">
+        <view class="td td-room">
+          <view class="room-info">
+            <text class="room-number">{{row.roomNumber}}</text>
+            <text class="bed-number">{{row.bedNumber}}床</text>
+          </view>
+        </view>
+        <view wx:for="{{row.cells}}" wx:key="*this" wx:for-index="ci" wx:for-item="cell"
+              class="td td-date {{headers[ci].isToday ? 'td-today' : ''}} {{headers[ci].isYesterday ? 'td-yesterday' : ''}}"
+              data-flat-index="{{row.flatIndex}}"
+              data-date="{{headers[ci].dateStr}}" data-label="{{headers[ci].label}}"
+              catchtap="onCellTap">
+          <block wx:if="{{cell.guest}}">
+            <view class="guest-cell {{cell.cellClass}}">
+              <text class="guest-name">{{cell.guest.name}}</text>
+            </view>
+          </block>
+          <view wx:else class="empty-cell">
+            <text class="empty-plus">＋</text>
+          </view>
+        </view>
+      </view>
+    </view>
+  </scroll-view>
+
+  <view wx:if="{{showAddRoomModal}}" class="modal-mask" catchtap="hideAddRoom">
+    <view class="modal-content" catchtap="noop">
+      <view class="modal-title">添加房间</view>
+      <view class="modal-field">
+        <text class="modal-field-label">房间号</text>
+        <input class="modal-input" placeholder="如 5C713" value="{{newRoomNumber}}" bindinput="onRoomNumberInput" focus="{{true}}" />
+      </view>
+      <view class="modal-field">
+        <text class="modal-field-label">床位数</text>
+        <input class="modal-input" type="number" placeholder="输入本房间床位数" value="{{newBedCount}}" bindinput="onBedCountInput" />
+      </view>
+      <view class="modal-hint">填 n 将自动生成该房间 1~n 号床位</view>
+      <view class="modal-actions">
+        <button class="btn-cancel" bindtap="hideAddRoom">取消</button>
+        <button class="btn-confirm" bindtap="confirmAddRoom">确认添加</button>
+      </view>
+    </view>
+  </view>
+
+  <!-- ====== 住客操作弹窗 ====== -->
+  <view wx:if="{{showGuestModal}}" class="modal-mask" catchtap="hideGuestModal">
+    <view class="modal-content" catchtap="noop">
+      <view class="modal-title">{{isEditing ? '续住 / 管理' : '添加住客'}}</view>
+      <view class="modal-info-line">
+        <text class="info-label">{{selectedRoomInfo}}</text>
+        <text class="info-label">入住日期: {{selectedDateLabel}}</text>
+      </view>
+      <view wx:if="{{!isEditing}}" class="modal-field">
+        <text class="modal-field-label">住客姓名</text>
+        <input class="modal-input" placeholder="输入住客姓名" value="{{guestName}}" bindinput="onGuestNameInput" focus="{{true}}" />
+      </view>
+      <view wx:if="{{isEditing}}" class="modal-field">
+        <text class="modal-field-label">住客姓名</text>
+        <text class="modal-value">{{guestName}}</text>
+      </view>
+      <view class="modal-field">
+        <text class="modal-field-label">{{isEditing ? '续住天数' : '入住天数'}}</text>
+        <input class="modal-input" type="number" placeholder="输入天数" value="{{guestDays}}" bindinput="onGuestDaysInput" />
+      </view>
+      <view class="modal-actions">
+        <button class="btn-cancel" bindtap="hideGuestModal">取消</button>
+        <button wx:if="{{isEditing}}" class="btn-danger" bindtap="deleteGuest">删除住客</button>
+        <button class="btn-confirm" bindtap="confirmGuest">{{isEditing ? '确认续住' : '确认入住'}}</button>
+      </view>
+    </view>
+  </view>
+</view>

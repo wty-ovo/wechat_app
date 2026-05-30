@@ -1,0 +1,36 @@
+<!-- tableRow 组件 -->
+<view class="tr {{row.bgClass}}">
+  <view class="td col-name">
+    <input
+      placeholder="输入姓名"
+      data-field="name"
+      value="{{row.name}}"
+      bindinput="onInput"
+    />
+  </view>
+  <view class="td col-room">
+    <input
+      placeholder="如 A101"
+      data-field="room"
+      value="{{row.room}}"
+      bindinput="onInput"
+    />
+  </view>
+  <view class="td col-days">
+    <input
+      type="number"
+      placeholder="0"
+      data-field="days"
+      value="{{row.days}}"
+      bindinput="onInput"
+    />
+  </view>
+  <view class="td col-date">
+    <picker mode="date" value="{{row.date}}" bindchange="onDateChange">
+      <view class="{{row.date ? 'picked' : ''}}">{{row.date || '选择日期'}}</view>
+    </picker>
+  </view>
+  <view class="td col-action">
+    <text class="btn-del" data-index="{{index}}" bindtap="onDelete">删除</text>
+  </view>
+</view>
