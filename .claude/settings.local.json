@@ -19,7 +19,10 @@
       "Bash(echo 'f.write\\(\"  data: {\\\\\\\\n\"\\)')",
       "Bash(echo 'f.write\\(\"    rooms: [], headers: [], tableData: [], totalBeds: 0,\\\\\\\\n\"\\)')",
       "Bash(echo 'f.write\\(\"    showAddRoomModal: false, showGuestModal: false,\\\\\\\\n\"\\)')",
-      "Bash(node *)"
+      "Bash(node *)",
+      "Bash(cat)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
     ]
   }
 }
